@@ -1,5 +1,7 @@
 from helpers import *
 
+import utils.transport
+import utils.session
 CONFIG = read_crypto_data('config.json')
 API_KEY = CONFIG['CMC_API_KEY']
 TE_API_ID = CONFIG['TELEGRAM_API_ID']
